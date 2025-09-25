@@ -12,3 +12,4 @@ C:\wamp64\www\TallerPg\TallerPG\obj\Debug\net9.0\refint\TallerPG.dll
 C:\wamp64\www\TallerPg\TallerPG\obj\Debug\net9.0\TallerPG.pdb
 C:\wamp64\www\TallerPg\TallerPG\obj\Debug\net9.0\TallerPG.genruntimeconfig.cache
 C:\wamp64\www\TallerPg\TallerPG\obj\Debug\net9.0\ref\TallerPG.dll
+C:\wamp64\www\TallerPg\TallerPG\obj\Debug\net9.0\TallerPG.sourcelink.json

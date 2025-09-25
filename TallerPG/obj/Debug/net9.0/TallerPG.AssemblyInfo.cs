@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TallerPG")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7f89ebeb48a29fbb436640cf635998da3a67b421")]
 [assembly: System.Reflection.AssemblyProductAttribute("TallerPG")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TallerPG")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

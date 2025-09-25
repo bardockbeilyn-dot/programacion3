@@ -39,4 +39,9 @@ public class Persona
         Console.WriteLine("Correo electrónico: " + Correo);
         Console.WriteLine("País: " + Pais);
     }
+
+    public float CalcularIMC()
+    {
+        return Peso / (Altura * Altura);
+    }
 }

@@ -3,8 +3,8 @@
 namespace TallerPG;
 internal class Program
 {
-    private static void Main(string[] args)
-{ 
+    private static void Main(string[] args)
+    {
         Persona persona = new Persona();
 
         // Solicitar y asignar datos a la persona
@@ -35,5 +35,9 @@ internal class Program
         // Mostrar los datos ingresados
         Console.WriteLine("\nDatos ingresados:");
         persona.MostrarDatos();
+        // Calcular y mostrar el IMC
+        float imc = persona.CalcularIMC();
+        Console.WriteLine("\nÍndice de Masa Corporal (IMC): " + imc.ToString("F2"));
+        
 }
 }
