@@ -37,7 +37,9 @@ internal class Program
         persona.MostrarDatos();
         // Calcular y mostrar el IMC
         float imc = persona.CalcularIMC();
-        Console.WriteLine("\nÍndice de Masa Corporal (IMC): " + imc.ToString("F2"));
-        
+        Console.WriteLine("\nÍndice de Masa Corporal (IMC): " + imc);
+
+        persona.ClasificarIMC();
+            
 }
 }
